@@ -1,31 +1,31 @@
 
 ========== PART A ==========
 
-Original Plaintext: 0$^JF&lAAAAAAAAAAAAAA
-Original Seed: 40294
-Ciphertext (hex): f2e8a04816f815d67fb6de4c153894ff459ea0286f
-Decrypted Plaintext: 0$^JF&lAAAAAAAAAAAAAA
+Original Plaintext: twnv[0I $AAAAAAAAAAAAAA
+Original Seed: 35158
+Ciphertext (hex): 819eda0f85964211bf63dab94658ac2e09cb2bd06b542b
+Decrypted Plaintext: twnv[0I $AAAAAAAAAAAAAA
 Encryption/Decryption Verified: True
 
 ----- SEED RECOVERY ATTACK -----
-Recovered Seed: 40294
-Recovered Plaintext: 0$^JF&lAAAAAAAAAAAAAA
-Position of Known Pattern: 7
-Recovered Keystream Segment: 973ef79f0d5479d5be04dfe1692e
+Recovered Seed: 35158
+Recovered Plaintext: twnv[0I $AAAAAAAAAAAAAA
+Position of Known Pattern: 9
+Recovered Keystream Segment: 229bf80719ed6f488a6a912a156a
 Full Plaintext Verification: True
 Known Pattern Verification: True
 
 ========== PART B ==========
 
-Original Timestamp: 1793958696
-Observed Token: bfe5790443c546572a9959aa56ab8a94
+Original Timestamp: 1796408788
+Observed Token: b794118ede0f3be3a21587ddc7cd494e
 
 ----- TIMESTAMP RECOVERY ATTACK -----
-Search Start: 1793958396
-Search End: 1793958996
+Search Start: 1796408488
+Search End: 1796409088
 Candidates Tested: 601
-Recovered Timestamp: 1793958696
-Regenerated Token: bfe5790443c546572a9959aa56ab8a94
+Recovered Timestamp: 1796408788
+Regenerated Token: b794118ede0f3be3a21587ddc7cd494e
 Token Verification: True
 
 ========== ASSIGNMENT COMPLETED ==========
