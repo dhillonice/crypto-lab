@@ -6,6 +6,7 @@ Each laboratory assignment is maintained in a separate Git branch to keep the wo
 
 ## Branch Organization
 
+```text
 crypto-lab
 │
 ├── main  → Repository overview and README
@@ -16,6 +17,7 @@ crypto-lab
 ├── ass5  → Assignment 5
 ├── ass6  → Assignment 6
 ├── ass7  → Assignment 7
-├── ass8  → Assignment 8 
-├── ass9  → Assignment 9 
-└── ass10 → Assignment 10 
+├── ass8  → Assignment 8
+├── ass9  → Assignment 9
+└── ass10 → Assignment 10
+```
